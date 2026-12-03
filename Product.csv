@@ -1,0 +1,13 @@
+ProductKey,Category,Product Name,Unit Price,Unit Cost
+P001,Electronics,Laptop,55000,42900.0
+P002,Electronics,Phone,22000,15840.0
+P003,Electronics,Headphones,2500,1375.0
+P004,Furniture,Chair,4500,2925.0
+P005,Furniture,Desk,9000,6120.0
+P006,Furniture,Bookshelf,6500,4160.0
+P007,Fashion,Shoes,2200,1144.0
+P008,Fashion,Shirt,1200,576.0
+P009,Fashion,Jeans,1800,990.0
+P010,Home,Mixer,3500,2170.0
+P011,Home,Air Fryer,8500,5950.0
+P012,Home,Cookware,2400,1392.0

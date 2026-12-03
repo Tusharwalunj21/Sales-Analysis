@@ -1,0 +1,1001 @@
+CustomerKey,Segment
+C0001,Consumer
+C0002,Small Business
+C0003,Corporate
+C0004,Corporate
+C0005,Corporate
+C0006,Small Business
+C0007,Consumer
+C0008,Small Business
+C0009,Consumer
+C0010,Consumer
+C0011,Corporate
+C0012,Small Business
+C0013,Small Business
+C0014,Small Business
+C0015,Small Business
+C0016,Small Business
+C0017,Corporate
+C0018,Consumer
+C0019,Small Business
+C0020,Corporate
+C0021,Corporate
+C0022,Corporate
+C0023,Consumer
+C0024,Small Business
+C0025,Small Business
+C0026,Corporate
+C0027,Corporate
+C0028,Small Business
+C0029,Corporate
+C0030,Corporate
+C0031,Corporate
+C0032,Consumer
+C0033,Consumer
+C0034,Corporate
+C0035,Small Business
+C0036,Consumer
+C0037,Small Business
+C0038,Small Business
+C0039,Consumer
+C0040,Corporate
+C0041,Consumer
+C0042,Small Business
+C0043,Small Business
+C0044,Corporate
+C0045,Consumer
+C0046,Small Business
+C0047,Corporate
+C0048,Small Business
+C0049,Small Business
+C0050,Small Business
+C0051,Small Business
+C0052,Consumer
+C0053,Corporate
+C0054,Corporate
+C0055,Corporate
+C0056,Consumer
+C0057,Corporate
+C0058,Consumer
+C0059,Small Business
+C0060,Small Business
+C0061,Small Business
+C0062,Small Business
+C0063,Corporate
+C0064,Small Business
+C0065,Corporate
+C0066,Consumer
+C0067,Small Business
+C0068,Corporate
+C0069,Consumer
+C0070,Corporate
+C0071,Small Business
+C0072,Consumer
+C0073,Corporate
+C0074,Consumer
+C0075,Small Business
+C0076,Corporate
+C0077,Consumer
+C0078,Consumer
+C0079,Corporate
+C0080,Small Business
+C0081,Small Business
+C0082,Corporate
+C0083,Consumer
+C0084,Small Business
+C0085,Corporate
+C0086,Small Business
+C0087,Consumer
+C0088,Consumer
+C0089,Small Business
+C0090,Small Business
+C0091,Corporate
+C0092,Small Business
+C0093,Small Business
+C0094,Corporate
+C0095,Small Business
+C0096,Consumer
+C0097,Consumer
+C0098,Small Business
+C0099,Corporate
+C0100,Consumer
+C0101,Small Business
+C0102,Consumer
+C0103,Small Business
+C0104,Consumer
+C0105,Small Business
+C0106,Small Business
+C0107,Small Business
+C0108,Corporate
+C0109,Corporate
+C0110,Small Business
+C0111,Consumer
+C0112,Small Business
+C0113,Corporate
+C0114,Corporate
+C0115,Corporate
+C0116,Corporate
+C0117,Consumer
+C0118,Consumer
+C0119,Consumer
+C0120,Consumer
+C0121,Corporate
+C0122,Small Business
+C0123,Corporate
+C0124,Corporate
+C0125,Small Business
+C0126,Corporate
+C0127,Consumer
+C0128,Small Business
+C0129,Corporate
+C0130,Corporate
+C0131,Corporate
+C0132,Corporate
+C0133,Consumer
+C0134,Corporate
+C0135,Small Business
+C0136,Consumer
+C0137,Corporate
+C0138,Consumer
+C0139,Corporate
+C0140,Corporate
+C0141,Small Business
+C0142,Consumer
+C0143,Consumer
+C0144,Corporate
+C0145,Small Business
+C0146,Small Business
+C0147,Consumer
+C0148,Consumer
+C0149,Small Business
+C0150,Consumer
+C0151,Small Business
+C0152,Consumer
+C0153,Small Business
+C0154,Consumer
+C0155,Corporate
+C0156,Corporate
+C0157,Consumer
+C0158,Corporate
+C0159,Corporate
+C0160,Small Business
+C0161,Small Business
+C0162,Corporate
+C0163,Corporate
+C0164,Corporate
+C0165,Corporate
+C0166,Small Business
+C0167,Consumer
+C0168,Consumer
+C0169,Corporate
+C0170,Consumer
+C0171,Consumer
+C0172,Consumer
+C0173,Small Business
+C0174,Small Business
+C0175,Small Business
+C0176,Corporate
+C0177,Small Business
+C0178,Consumer
+C0179,Small Business
+C0180,Corporate
+C0181,Small Business
+C0182,Consumer
+C0183,Corporate
+C0184,Small Business
+C0185,Corporate
+C0186,Corporate
+C0187,Consumer
+C0188,Corporate
+C0189,Consumer
+C0190,Consumer
+C0191,Small Business
+C0192,Corporate
+C0193,Corporate
+C0194,Corporate
+C0195,Small Business
+C0196,Consumer
+C0197,Corporate
+C0198,Consumer
+C0199,Corporate
+C0200,Small Business
+C0201,Corporate
+C0202,Small Business
+C0203,Corporate
+C0204,Small Business
+C0205,Corporate
+C0206,Consumer
+C0207,Small Business
+C0208,Small Business
+C0209,Consumer
+C0210,Small Business
+C0211,Consumer
+C0212,Small Business
+C0213,Small Business
+C0214,Corporate
+C0215,Small Business
+C0216,Consumer
+C0217,Consumer
+C0218,Consumer
+C0219,Corporate
+C0220,Small Business
+C0221,Consumer
+C0222,Corporate
+C0223,Small Business
+C0224,Consumer
+C0225,Small Business
+C0226,Consumer
+C0227,Small Business
+C0228,Corporate
+C0229,Corporate
+C0230,Consumer
+C0231,Corporate
+C0232,Small Business
+C0233,Consumer
+C0234,Small Business
+C0235,Corporate
+C0236,Small Business
+C0237,Corporate
+C0238,Corporate
+C0239,Consumer
+C0240,Corporate
+C0241,Consumer
+C0242,Corporate
+C0243,Consumer
+C0244,Corporate
+C0245,Corporate
+C0246,Consumer
+C0247,Small Business
+C0248,Corporate
+C0249,Small Business
+C0250,Consumer
+C0251,Consumer
+C0252,Corporate
+C0253,Consumer
+C0254,Consumer
+C0255,Corporate
+C0256,Consumer
+C0257,Small Business
+C0258,Consumer
+C0259,Consumer
+C0260,Corporate
+C0261,Small Business
+C0262,Consumer
+C0263,Consumer
+C0264,Small Business
+C0265,Small Business
+C0266,Corporate
+C0267,Corporate
+C0268,Corporate
+C0269,Corporate
+C0270,Corporate
+C0271,Consumer
+C0272,Consumer
+C0273,Consumer
+C0274,Small Business
+C0275,Corporate
+C0276,Corporate
+C0277,Corporate
+C0278,Small Business
+C0279,Consumer
+C0280,Consumer
+C0281,Consumer
+C0282,Corporate
+C0283,Small Business
+C0284,Corporate
+C0285,Corporate
+C0286,Small Business
+C0287,Consumer
+C0288,Corporate
+C0289,Corporate
+C0290,Corporate
+C0291,Small Business
+C0292,Consumer
+C0293,Small Business
+C0294,Consumer
+C0295,Corporate
+C0296,Corporate
+C0297,Small Business
+C0298,Corporate
+C0299,Consumer
+C0300,Consumer
+C0301,Corporate
+C0302,Small Business
+C0303,Consumer
+C0304,Small Business
+C0305,Corporate
+C0306,Consumer
+C0307,Consumer
+C0308,Corporate
+C0309,Consumer
+C0310,Consumer
+C0311,Corporate
+C0312,Small Business
+C0313,Consumer
+C0314,Consumer
+C0315,Consumer
+C0316,Corporate
+C0317,Small Business
+C0318,Small Business
+C0319,Small Business
+C0320,Small Business
+C0321,Consumer
+C0322,Consumer
+C0323,Corporate
+C0324,Small Business
+C0325,Small Business
+C0326,Consumer
+C0327,Consumer
+C0328,Consumer
+C0329,Consumer
+C0330,Corporate
+C0331,Corporate
+C0332,Corporate
+C0333,Consumer
+C0334,Small Business
+C0335,Corporate
+C0336,Small Business
+C0337,Small Business
+C0338,Consumer
+C0339,Consumer
+C0340,Small Business
+C0341,Corporate
+C0342,Consumer
+C0343,Corporate
+C0344,Corporate
+C0345,Small Business
+C0346,Consumer
+C0347,Small Business
+C0348,Small Business
+C0349,Consumer
+C0350,Consumer
+C0351,Corporate
+C0352,Consumer
+C0353,Consumer
+C0354,Corporate
+C0355,Small Business
+C0356,Small Business
+C0357,Consumer
+C0358,Small Business
+C0359,Consumer
+C0360,Small Business
+C0361,Small Business
+C0362,Small Business
+C0363,Consumer
+C0364,Small Business
+C0365,Consumer
+C0366,Corporate
+C0367,Corporate
+C0368,Consumer
+C0369,Consumer
+C0370,Small Business
+C0371,Corporate
+C0372,Corporate
+C0373,Corporate
+C0374,Corporate
+C0375,Small Business
+C0376,Consumer
+C0377,Small Business
+C0378,Small Business
+C0379,Corporate
+C0380,Consumer
+C0381,Consumer
+C0382,Small Business
+C0383,Small Business
+C0384,Consumer
+C0385,Consumer
+C0386,Consumer
+C0387,Consumer
+C0388,Small Business
+C0389,Small Business
+C0390,Consumer
+C0391,Small Business
+C0392,Consumer
+C0393,Corporate
+C0394,Corporate
+C0395,Small Business
+C0396,Small Business
+C0397,Consumer
+C0398,Consumer
+C0399,Consumer
+C0400,Consumer
+C0401,Small Business
+C0402,Small Business
+C0403,Consumer
+C0404,Small Business
+C0405,Corporate
+C0406,Corporate
+C0407,Corporate
+C0408,Consumer
+C0409,Small Business
+C0410,Consumer
+C0411,Consumer
+C0412,Consumer
+C0413,Consumer
+C0414,Consumer
+C0415,Consumer
+C0416,Small Business
+C0417,Small Business
+C0418,Consumer
+C0419,Consumer
+C0420,Corporate
+C0421,Small Business
+C0422,Small Business
+C0423,Small Business
+C0424,Corporate
+C0425,Corporate
+C0426,Consumer
+C0427,Small Business
+C0428,Small Business
+C0429,Consumer
+C0430,Small Business
+C0431,Consumer
+C0432,Small Business
+C0433,Small Business
+C0434,Consumer
+C0435,Corporate
+C0436,Consumer
+C0437,Corporate
+C0438,Small Business
+C0439,Consumer
+C0440,Corporate
+C0441,Small Business
+C0442,Consumer
+C0443,Consumer
+C0444,Corporate
+C0445,Corporate
+C0446,Corporate
+C0447,Consumer
+C0448,Small Business
+C0449,Corporate
+C0450,Consumer
+C0451,Small Business
+C0452,Small Business
+C0453,Corporate
+C0454,Consumer
+C0455,Corporate
+C0456,Corporate
+C0457,Consumer
+C0458,Corporate
+C0459,Small Business
+C0460,Consumer
+C0461,Small Business
+C0462,Consumer
+C0463,Small Business
+C0464,Corporate
+C0465,Consumer
+C0466,Small Business
+C0467,Consumer
+C0468,Corporate
+C0469,Consumer
+C0470,Small Business
+C0471,Small Business
+C0472,Small Business
+C0473,Corporate
+C0474,Corporate
+C0475,Corporate
+C0476,Small Business
+C0477,Small Business
+C0478,Consumer
+C0479,Corporate
+C0480,Consumer
+C0481,Consumer
+C0482,Small Business
+C0483,Consumer
+C0484,Small Business
+C0485,Corporate
+C0486,Consumer
+C0487,Corporate
+C0488,Corporate
+C0489,Small Business
+C0490,Corporate
+C0491,Small Business
+C0492,Small Business
+C0493,Small Business
+C0494,Corporate
+C0495,Consumer
+C0496,Corporate
+C0497,Consumer
+C0498,Corporate
+C0499,Small Business
+C0500,Corporate
+C0501,Consumer
+C0502,Corporate
+C0503,Small Business
+C0504,Small Business
+C0505,Consumer
+C0506,Corporate
+C0507,Corporate
+C0508,Consumer
+C0509,Consumer
+C0510,Consumer
+C0511,Small Business
+C0512,Small Business
+C0513,Small Business
+C0514,Small Business
+C0515,Small Business
+C0516,Consumer
+C0517,Small Business
+C0518,Consumer
+C0519,Corporate
+C0520,Corporate
+C0521,Corporate
+C0522,Consumer
+C0523,Consumer
+C0524,Small Business
+C0525,Consumer
+C0526,Consumer
+C0527,Small Business
+C0528,Consumer
+C0529,Small Business
+C0530,Small Business
+C0531,Corporate
+C0532,Consumer
+C0533,Consumer
+C0534,Consumer
+C0535,Corporate
+C0536,Consumer
+C0537,Corporate
+C0538,Consumer
+C0539,Corporate
+C0540,Consumer
+C0541,Small Business
+C0542,Consumer
+C0543,Consumer
+C0544,Consumer
+C0545,Small Business
+C0546,Consumer
+C0547,Corporate
+C0548,Corporate
+C0549,Corporate
+C0550,Small Business
+C0551,Small Business
+C0552,Corporate
+C0553,Small Business
+C0554,Consumer
+C0555,Small Business
+C0556,Corporate
+C0557,Small Business
+C0558,Small Business
+C0559,Small Business
+C0560,Small Business
+C0561,Corporate
+C0562,Consumer
+C0563,Corporate
+C0564,Consumer
+C0565,Small Business
+C0566,Consumer
+C0567,Consumer
+C0568,Consumer
+C0569,Corporate
+C0570,Corporate
+C0571,Small Business
+C0572,Corporate
+C0573,Consumer
+C0574,Consumer
+C0575,Consumer
+C0576,Corporate
+C0577,Small Business
+C0578,Corporate
+C0579,Small Business
+C0580,Consumer
+C0581,Consumer
+C0582,Small Business
+C0583,Consumer
+C0584,Consumer
+C0585,Corporate
+C0586,Small Business
+C0587,Small Business
+C0588,Consumer
+C0589,Small Business
+C0590,Small Business
+C0591,Small Business
+C0592,Small Business
+C0593,Consumer
+C0594,Small Business
+C0595,Consumer
+C0596,Small Business
+C0597,Corporate
+C0598,Small Business
+C0599,Corporate
+C0600,Corporate
+C0601,Corporate
+C0602,Small Business
+C0603,Small Business
+C0604,Consumer
+C0605,Small Business
+C0606,Corporate
+C0607,Consumer
+C0608,Corporate
+C0609,Small Business
+C0610,Small Business
+C0611,Small Business
+C0612,Corporate
+C0613,Small Business
+C0614,Corporate
+C0615,Small Business
+C0616,Corporate
+C0617,Consumer
+C0618,Consumer
+C0619,Consumer
+C0620,Consumer
+C0621,Corporate
+C0622,Corporate
+C0623,Consumer
+C0624,Corporate
+C0625,Corporate
+C0626,Consumer
+C0627,Corporate
+C0628,Corporate
+C0629,Corporate
+C0630,Corporate
+C0631,Small Business
+C0632,Consumer
+C0633,Corporate
+C0634,Corporate
+C0635,Consumer
+C0636,Small Business
+C0637,Consumer
+C0638,Consumer
+C0639,Small Business
+C0640,Small Business
+C0641,Small Business
+C0642,Small Business
+C0643,Small Business
+C0644,Corporate
+C0645,Small Business
+C0646,Consumer
+C0647,Corporate
+C0648,Corporate
+C0649,Small Business
+C0650,Small Business
+C0651,Corporate
+C0652,Corporate
+C0653,Consumer
+C0654,Small Business
+C0655,Corporate
+C0656,Corporate
+C0657,Small Business
+C0658,Corporate
+C0659,Consumer
+C0660,Consumer
+C0661,Consumer
+C0662,Small Business
+C0663,Consumer
+C0664,Consumer
+C0665,Corporate
+C0666,Small Business
+C0667,Corporate
+C0668,Small Business
+C0669,Small Business
+C0670,Consumer
+C0671,Small Business
+C0672,Corporate
+C0673,Corporate
+C0674,Consumer
+C0675,Corporate
+C0676,Small Business
+C0677,Corporate
+C0678,Consumer
+C0679,Corporate
+C0680,Small Business
+C0681,Small Business
+C0682,Consumer
+C0683,Small Business
+C0684,Small Business
+C0685,Consumer
+C0686,Small Business
+C0687,Corporate
+C0688,Corporate
+C0689,Corporate
+C0690,Small Business
+C0691,Small Business
+C0692,Small Business
+C0693,Small Business
+C0694,Small Business
+C0695,Consumer
+C0696,Consumer
+C0697,Small Business
+C0698,Corporate
+C0699,Consumer
+C0700,Consumer
+C0701,Corporate
+C0702,Corporate
+C0703,Consumer
+C0704,Consumer
+C0705,Consumer
+C0706,Corporate
+C0707,Consumer
+C0708,Corporate
+C0709,Corporate
+C0710,Corporate
+C0711,Small Business
+C0712,Corporate
+C0713,Small Business
+C0714,Small Business
+C0715,Small Business
+C0716,Small Business
+C0717,Corporate
+C0718,Corporate
+C0719,Consumer
+C0720,Corporate
+C0721,Consumer
+C0722,Small Business
+C0723,Small Business
+C0724,Consumer
+C0725,Small Business
+C0726,Consumer
+C0727,Small Business
+C0728,Consumer
+C0729,Corporate
+C0730,Corporate
+C0731,Small Business
+C0732,Corporate
+C0733,Small Business
+C0734,Small Business
+C0735,Consumer
+C0736,Small Business
+C0737,Small Business
+C0738,Corporate
+C0739,Small Business
+C0740,Small Business
+C0741,Small Business
+C0742,Small Business
+C0743,Corporate
+C0744,Consumer
+C0745,Small Business
+C0746,Corporate
+C0747,Corporate
+C0748,Consumer
+C0749,Consumer
+C0750,Consumer
+C0751,Small Business
+C0752,Consumer
+C0753,Consumer
+C0754,Small Business
+C0755,Corporate
+C0756,Corporate
+C0757,Small Business
+C0758,Corporate
+C0759,Consumer
+C0760,Small Business
+C0761,Consumer
+C0762,Corporate
+C0763,Small Business
+C0764,Small Business
+C0765,Corporate
+C0766,Small Business
+C0767,Corporate
+C0768,Corporate
+C0769,Consumer
+C0770,Corporate
+C0771,Corporate
+C0772,Small Business
+C0773,Consumer
+C0774,Small Business
+C0775,Small Business
+C0776,Small Business
+C0777,Corporate
+C0778,Consumer
+C0779,Consumer
+C0780,Small Business
+C0781,Small Business
+C0782,Corporate
+C0783,Consumer
+C0784,Consumer
+C0785,Corporate
+C0786,Corporate
+C0787,Consumer
+C0788,Small Business
+C0789,Corporate
+C0790,Consumer
+C0791,Consumer
+C0792,Corporate
+C0793,Small Business
+C0794,Small Business
+C0795,Corporate
+C0796,Consumer
+C0797,Small Business
+C0798,Corporate
+C0799,Consumer
+C0800,Corporate
+C0801,Consumer
+C0802,Consumer
+C0803,Corporate
+C0804,Small Business
+C0805,Small Business
+C0806,Small Business
+C0807,Corporate
+C0808,Consumer
+C0809,Corporate
+C0810,Small Business
+C0811,Consumer
+C0812,Small Business
+C0813,Small Business
+C0814,Consumer
+C0815,Small Business
+C0816,Small Business
+C0817,Consumer
+C0818,Consumer
+C0819,Corporate
+C0820,Small Business
+C0821,Consumer
+C0822,Corporate
+C0823,Consumer
+C0824,Corporate
+C0825,Corporate
+C0826,Consumer
+C0827,Small Business
+C0828,Small Business
+C0829,Small Business
+C0830,Consumer
+C0831,Consumer
+C0832,Consumer
+C0833,Corporate
+C0834,Consumer
+C0835,Small Business
+C0836,Small Business
+C0837,Small Business
+C0838,Consumer
+C0839,Consumer
+C0840,Small Business
+C0841,Consumer
+C0842,Corporate
+C0843,Small Business
+C0844,Consumer
+C0845,Consumer
+C0846,Consumer
+C0847,Consumer
+C0848,Consumer
+C0849,Small Business
+C0850,Corporate
+C0851,Small Business
+C0852,Small Business
+C0853,Small Business
+C0854,Consumer
+C0855,Consumer
+C0856,Small Business
+C0857,Consumer
+C0858,Consumer
+C0859,Small Business
+C0860,Small Business
+C0861,Small Business
+C0862,Small Business
+C0863,Consumer
+C0864,Small Business
+C0865,Small Business
+C0866,Small Business
+C0867,Small Business
+C0868,Small Business
+C0869,Corporate
+C0870,Consumer
+C0871,Corporate
+C0872,Consumer
+C0873,Consumer
+C0874,Consumer
+C0875,Small Business
+C0876,Corporate
+C0877,Corporate
+C0878,Small Business
+C0879,Corporate
+C0880,Corporate
+C0881,Consumer
+C0882,Small Business
+C0883,Corporate
+C0884,Consumer
+C0885,Small Business
+C0886,Small Business
+C0887,Consumer
+C0888,Consumer
+C0889,Consumer
+C0890,Consumer
+C0891,Consumer
+C0892,Small Business
+C0893,Corporate
+C0894,Small Business
+C0895,Small Business
+C0896,Corporate
+C0897,Corporate
+C0898,Consumer
+C0899,Consumer
+C0900,Corporate
+C0901,Consumer
+C0902,Consumer
+C0903,Consumer
+C0904,Small Business
+C0905,Corporate
+C0906,Small Business
+C0907,Corporate
+C0908,Consumer
+C0909,Corporate
+C0910,Consumer
+C0911,Small Business
+C0912,Consumer
+C0913,Corporate
+C0914,Small Business
+C0915,Corporate
+C0916,Corporate
+C0917,Corporate
+C0918,Small Business
+C0919,Consumer
+C0920,Corporate
+C0921,Small Business
+C0922,Corporate
+C0923,Corporate
+C0924,Consumer
+C0925,Consumer
+C0926,Small Business
+C0927,Corporate
+C0928,Consumer
+C0929,Corporate
+C0930,Corporate
+C0931,Corporate
+C0932,Small Business
+C0933,Consumer
+C0934,Corporate
+C0935,Corporate
+C0936,Small Business
+C0937,Consumer
+C0938,Consumer
+C0939,Corporate
+C0940,Corporate
+C0941,Small Business
+C0942,Corporate
+C0943,Small Business
+C0944,Corporate
+C0945,Consumer
+C0946,Consumer
+C0947,Small Business
+C0948,Consumer
+C0949,Small Business
+C0950,Consumer
+C0951,Consumer
+C0952,Consumer
+C0953,Corporate
+C0954,Corporate
+C0955,Small Business
+C0956,Corporate
+C0957,Corporate
+C0958,Corporate
+C0959,Small Business
+C0960,Corporate
+C0961,Consumer
+C0962,Corporate
+C0963,Small Business
+C0964,Consumer
+C0965,Small Business
+C0966,Corporate
+C0967,Corporate
+C0968,Consumer
+C0969,Small Business
+C0970,Consumer
+C0971,Consumer
+C0972,Corporate
+C0973,Corporate
+C0974,Corporate
+C0975,Consumer
+C0976,Consumer
+C0977,Consumer
+C0978,Corporate
+C0979,Corporate
+C0980,Corporate
+C0981,Corporate
+C0982,Small Business
+C0983,Corporate
+C0984,Corporate
+C0985,Corporate
+C0986,Corporate
+C0987,Corporate
+C0988,Consumer
+C0989,Consumer
+C0990,Small Business
+C0991,Corporate
+C0992,Corporate
+C0993,Consumer
+C0994,Corporate
+C0995,Corporate
+C0996,Corporate
+C0997,Corporate
+C0998,Corporate
+C0999,Small Business
+C1000,Corporate
